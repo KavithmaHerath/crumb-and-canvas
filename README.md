@@ -1,8 +1,14 @@
 # 🍰 Crumb & Canvas - Where Every Creation Becomes a Sweet Masterpiece
 
-\<p align="center">   \<img src="./screenshot/home.jpg" alt="Crumb & Canvas - Homepage" width="100%"> \</p>
+<p align="center">
+  <img src="./screenshot/home.jpg" alt="Crumb & Canvas - Homepage" width="100%">
+</p>
 
-\<p align="center">   \<strong>Beautiful Cakes. Memorable Moments.\</strong>   \<br/>   An online platform for cake shopping, custom cake orders and bakery management. \</p>
+<p align="center">
+  <strong>Beautiful Cakes. Memorable Moments.</strong>
+  <br/>
+  An online platform for cake shopping, custom cake orders and bakery management.
+</p>
 
 ---
 
@@ -32,14 +38,14 @@ Built using **React.js and Firebase**, the system combines an interactive shoppi
 
 ## 🛠️ Technology Stack
 
-| Category              | Technologies                      |
-| :-------------------- | :-------------------------------- |
-| **Frontend**          | React.js, JavaScript, HTML5, CSS3 |
-| **Backend Services**  | Firebase                          |
-| **Authentication**    | Firebase Authentication           |
-| **Database**          | Cloud Firestore                   |
-| **Routing**           | React Router                      |
-| **Development Tools** | Git, GitHub                       |
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React.js, JavaScript, HTML5, CSS3 |
+| **Backend Services** | Firebase |
+| **Authentication** | Firebase Authentication |
+| **Database** | Cloud Firestore |
+| **Routing** | React Router |
+| **Development Tools** | Git, GitHub |
 
 ## 🏗️ Application Architecture
 
@@ -107,14 +113,14 @@ Crumb & Canvas uses Firebase to support authentication and cloud-based applicati
 
 The application works with the following Firestore collections:
 
-| Collection      | Purpose                      |
-| :-------------- | :--------------------------- |
-| `products`      | Cake and product information |
-| `customers`     | Customer account information |
-| `orders`        | Customer order records       |
-| `cakeEnquiries` | Custom cake enquiries        |
-| `messages`      | Customer messages            |
-| `adminSettings` | Administrative settings      |
+| Collection | Purpose |
+| :--- | :--- |
+| `products` | Cake and product information |
+| `customers` | Customer account information |
+| `orders` | Customer order records |
+| `cakeEnquiries` | Custom cake enquiries |
+| `messages` | Customer messages |
+| `adminSettings` | Administrative settings |
 
 Firebase Authentication handles customer account registration and login, while Cloud Firestore stores application data.
 
@@ -127,6 +133,7 @@ Firebase Authentication handles customer account registration and login, while C
 5. **Place an Order** – Submit the order through the checkout process.
 6. **Track Order Information** – Access order-related information through the customer account.
 7. **Manage Operations** – Administrators manage products, customers, orders and enquiries through the admin dashboard.
+
 ---
 
 ## 🎯 Project Objectives
@@ -140,13 +147,14 @@ Firebase Authentication handles customer account registration and login, while C
 
 ## 👩‍💻 Author
 
-Kavithma Herath
+**Kavithma Herath**
 
-Where Every Creation Becomes a Sweet Masterpiece
+*Where Every Creation Becomes a Sweet Masterpiece*
+
 ---
 
-\<p align="center">
-&#x20; \<strong>🍰 Crumb & Canvas\</strong>
-&#x20; \<br/>
-&#x20; \<em>A World of Flavour, Creativity, and Beautifully Crafted Moments.\</em>
-\</p>
+<p align="center">
+  <strong>🍰 Crumb & Canvas</strong>
+  <br/>
+  <em>A World of Flavour, Creativity, and Beautifully Crafted Moments.</em>
+</p>
