@@ -166,6 +166,7 @@ The application works with the following Firestore collections:
 
 **Kavithma Herath**
 
+Where Every Creation Becomes a Sweet Masterpiece.
 ---
 
 <p align="center">
@@ -173,5 +174,4 @@ The application works with the following Firestore collections:
   <br>
   <em>A World of Flavour, Creativity, and Beautifully Crafted Moments.</em>
   <br><br>
-  <strong>Where Every Creation Becomes a Sweet Masterpiece.</strong>
 </p>
