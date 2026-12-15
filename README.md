@@ -8,38 +8,29 @@
 <p align="center">
   <strong>Beautiful Cakes. Memorable Moments.</strong>
   <br>
-  An online platform for cake shopping, custom cake orders, and bakery management.
+  A delightful digital experience for discovering handcrafted cakes, placing orders, and creating custom designs.
 </p>
 
 ---
 
 ## 📌 About the Project
 
-**Crumb & Canvas** is a web-based online cake ordering and bakery management system developed to bring the cake shopping experience online.
+**Crumb & Canvas** is a modern, responsive cake-ordering and management website developed for a Sri Lankan custom cake business. It is designed to provide customers with a seamless and enjoyable experience when exploring cake collections, selecting products, placing orders, and requesting personalized cake designs.
 
-The platform allows customers to explore cake collections, view product details, manage shopping carts, place orders, and submit custom cake enquiries. It also provides dedicated dashboards for customers and administrators to manage accounts and bakery operations.
+The website offers a variety of customer-focused features, including cake browsing, detailed product information, shopping cart management, order placement, and custom cake enquiries. It also includes dedicated customer and administrator dashboards for managing user accounts, orders, products, and other essential operations.
 
-Built using **React.js and Firebase**, the system combines an interactive shopping experience with cloud-based authentication and data management.
+Built using **React.js and Firebase**, Crumb & Canvas combines an elegant and interactive user interface with reliable authentication and cloud-based data management.
 
 ---
 
 ## ✨ Features
 
-| Feature | Description |
-|---|---|
-| 🏠 **Interactive Homepage** | Explore featured cakes and bakery collections. |
-| 🛍️ **Cake Shopping** | Browse products and view detailed product information. |
-| 🎂 **Custom Cake Orders** | Submit enquiries for personalized cake designs. |
-| 🛒 **Shopping Cart** | Add products, manage quantities, and review selections. |
-| 📦 **Order Checkout** | Submit orders with delivery or pickup details. |
-| 🔐 **User Authentication** | Customer registration, login, and password recovery. |
-| 👤 **Customer Dashboard** | Access account and order-related information. |
-| ⭐ **Product Reviews** | View and submit customer reviews. |
-| 📊 **Admin Dashboard** | Manage bakery activities from a centralized interface. |
-| 🍰 **Cake Management** | Create, update, and manage cake products. |
-| 👥 **Customer Management** | Access and manage customer records. |
-| 📋 **Order Management** | View and update customer orders. |
-| 📩 **Enquiry Management** | Manage custom cake enquiries and customer messages. |
+- 🏠 **Cake Browsing & Product Details** – Explore cake collections, product information, sizes, pricing, and customer reviews.
+- 🎂 **Custom Cake Enquiries** – Request personalized cake designs, upload reference images, and submit special requirements.
+- 🛒 **Cart, Checkout & Payments** – Manage cart items, select delivery or pickup, and choose available payment methods.
+- 🔐 **Authentication & Customer Dashboard** – Register, log in, manage profiles, and access order history and custom enquiries.
+- 📦 **Order & Delivery Management** – Manage order details, order statuses, delivery arrangements, and payment records.
+- 📊 **Admin Dashboard & Management** – Manage cakes, customers, orders, messages, enquiries, notifications, and website settings.
 
 ---
 
@@ -47,7 +38,7 @@ Built using **React.js and Firebase**, the system combines an interactive shoppi
 
 | Category | Technologies |
 |---|---|
-| **Frontend** | React.js, JavaScript, HTML5, CSS3 |
+| **Frontend** | React.js |
 | **Backend Services** | Firebase |
 | **Authentication** | Firebase Authentication |
 | **Database** | Cloud Firestore |
@@ -139,26 +130,14 @@ The application works with the following Firestore collections:
 
 ---
 
-## 🔄 How It Works
-
-1. **Browse Cakes** – Explore the available cake collections.
-2. **Choose Products** – View cake details and select desired products.
-3. **Add to Cart** – Manage selected products and quantities.
-4. **Checkout** – Enter the necessary order and delivery information.
-5. **Place an Order** – Submit the order through the checkout process.
-6. **Track Order Information** – Access order-related information through the customer account.
-7. **Manage Operations** – Administrators manage products, customers, orders, and enquiries through the admin dashboard.
-
----
-
 ## 🎯 Project Objectives
 
-- Develop a user-friendly online cake ordering platform.
-- Make cake browsing and purchasing more convenient.
-- Provide a dedicated facility for custom cake enquiries.
-- Implement customer authentication and account management.
-- Simplify bakery product and order administration.
-- Provide centralized management functionality for administrators.
+- Develop a modern, responsive cake-ordering website.
+- Enhance the cake browsing and ordering experience.
+- Support personalized cake designs and custom enquiries.
+- Provide secure customer authentication and account management.
+- Streamline product, customer, and order management.
+- Centralize administrative operations through an admin dashboard.
 
 ---
 
@@ -167,6 +146,7 @@ The application works with the following Firestore collections:
 **Kavithma Herath**
 
 ### Where Every Creation Becomes a Sweet Masterpiece.
+
 ---
 
 <p align="center">
