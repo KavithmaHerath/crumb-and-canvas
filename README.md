@@ -1,7 +1,7 @@
 ## 🍰 Crumb & Canvas - Where Every Creation Becomes a Sweet Masterpiece
 
 <p align="center"> 
-  <img src="./screenshot/home.jpg" alt="Crumb & Canvas Homepage" width="100%">
+  <img src="./screenshot/homepage.jpg" alt="Crumb & Canvas Homepage" width="100%">
 </p>
 
 <p align="center">
